@@ -1,5 +1,9 @@
 # AGENTS.md
 
+## Operation CWAL V3 — isolated pilot branch only
+
+On `cwal/v3-pr135138`, bare `operation cwal` means immediately follow [versions/v3/ROUTER.md](versions/v3/ROUTER.md) and the exact CURRENT in [workflow/v3/state.md](workflow/v3/state.md). This is a V3 documentation-governance pilot, not production runtime adoption. Preserve all original Grafana guidance below and all scoped instructions; the Grafana explicit human push gate is binding. Keep pilot governance separate from the local implementation worktree and actual PR. No automatic PR push, publication, merge, deployment or force. Other branches are unchanged. Ordinary inquiries are read-only.
+
 <!-- version: 2.5.0 -->
 
 This file provides guidance to AI agents when working with code in the Grafana repository.
